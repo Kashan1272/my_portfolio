@@ -6,16 +6,9 @@ import { AnimatedSection } from './AnimatedSection';
 
 export const About: React.FC = () => {
   const personalDetails = [
-    { label: "FATHER'S NAME", value: personalData.fatherName, icon: Users },
-    { label: "DATE OF BIRTH", value: personalData.dateOfBirth, icon: Cake },
-    { label: "DOMICILE", value: personalData.domicile, icon: MapPinned },
-    { label: "GENDER", value: personalData.gender, icon: VenetianMask },
-    { label: "RELIGION", value: personalData.religion, icon: BookOpenCheck },
-    { label: "MARITAL STATUS", value: personalData.maritalStatus, icon: Heart },
     { label: "NATIONALITY", value: personalData.nationality, icon: Flag },
     { label: "LOCATION", value: personalData.location, icon: MapPin },
     { label: "EMAIL", value: personalData.email, icon: Mail },
-    { label: "PHONE", value: personalData.phone, icon: Phone },
   ];
 
   return (

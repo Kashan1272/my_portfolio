@@ -24,14 +24,7 @@ export const personalData = {
   phone: "+92 314 9610174",
   whatsappNumber: "923149610174",
   status: "Open to Opportunities",
-  resumeUrl: "https://drive.google.com/file/d/1PhbJ9Ydgjgh3HLnmaLB3VJDbxtrbwHMA/view?usp=drivesdk",  
-
-  fatherName: "Abid Hussain Khan",
-  dateOfBirth: "14 July, 2006",
-  domicile: "Muzaffargarh (Punjab)",
-  gender: "Male",
-  religion: "Islam",
-  maritalStatus: "Single",
+  resumeUrl: "https://drive.google.com/file/d/1PhbJ9Ydgjgh3HLnmaLB3VJDbxtrbwHMA/view?usp=drivesdk",
   nationality: "Pakistani",
 
   socials: {
@@ -131,7 +124,7 @@ export const educationData: EducationItem[] = [
       "Focusing on Deep Learning, Computer Vision, Pattern Recognition, and Machine Learning Systems.",
     icon: "GraduationCap",
   },
-  
+
 ];
 
 export const experienceData: ExperienceItem[] = [
@@ -154,17 +147,60 @@ export const experienceData: ExperienceItem[] = [
     ],
   },
   {
-  role: "AI & Machine Learning Intern",
-  company: "Adeeb Technology Lab",
-  period: "May 2026 - August 2026",
-  points: [
-    "Developed AI-powered applications using Python, ML, and LLMs, including an AI Interview Agent, AI chatbots, and automation systems.",
-    "Built and optimized intelligent AI solutions for prediction, data analysis, and real-world problem solving.",
-  ],
-},
+    role: "AI & Machine Learning Intern",
+    company: "Adeeb Technology Lab",
+    period: "May 2026 - August 2026",
+    points: [
+      "Developed AI-powered applications using Python, ML, and LLMs, including an AI Interview Agent, AI chatbots, and automation systems.",
+      "Built and optimized intelligent AI solutions for prediction, data analysis, and real-world problem solving.",
+    ],
+  },
+  {
+    role: "Data Science Intern",
+    company: "10 Pearls",
+    period: "August 2026 - September 2026",
+    points: [
+      "Built an end-to-end Machine Learning & MLOps projects",
+      "Gained Hands on experience with Data Science, model training, EDA, feature production, Live model deployment",
+    ],
+  },
+
 ];
 
 export const projectsData: Project[] = [
+  {
+    id: "AQI prediction",
+    title: "Pearls AQI predictor",
+    description:
+      "A fully functional real-time AQI prediction project which tell you the AQI of 72 hours while it training every hour and everyday to gather accurate data, built with Python and Streamlit, with model deployment on hopswork.",
+    tags: ["Python", "API integration", "EDA", "Model deployment", "Hopswork"],
+    demoUrl: "https://aqiprediction-ai.streamlit.app/",
+    githubUrl: "https://github.com/Kashan1272/Aqi_prediction.git",
+    category: "ml",
+    imagePlaceholderColor: "from-zinc-900 to-emerald-950/70",
+  },
+  {
+    id: "Adeeb Lead Hunter",
+    title: "Adeeb AI Lead Hunter",
+    description:
+      "A real-time lead hunter project made with free APIs which gather laeds of selected cities and give audit, cold calling script and a proper space to track the lead progress.",
+    tags: ["React", "API integration", "Scrapping"],
+    demoUrl: "https://adeeb-lead-hunter-web-app-six.vercel.app/",
+    githubUrl: "https://github.com/AdeebTechLab/Adeeb-Lead-Hunter-WebApp.git",
+    category: "backend",
+    imagePlaceholderColor: "from-zinc-900 to-emerald-950/70",
+  },
+  {
+    id: "quran-lms",
+    title: "Quran LMS — Learning Management System",
+    description:
+      "A full-featured Quran Learning Management System with separate Admin, Teacher, and Student panels for managing classes, tracking student progress, and streamlining online Quran education.",
+    tags: ["LMS", "Full-Stack", "Admin Panel", "Web App"],
+    demoUrl: "https://madrasa-lms-web-app.vercel.app/",
+    githubUrl: "https://github.com/Kashan1272/lms",
+    category: "backend",
+    imagePlaceholderColor: "from-indigo-950/80 to-zinc-900",
+  },
   {
     id: "adeeb-chatbot",
     title: "Adeeb AI Chatbot",
@@ -181,34 +217,23 @@ export const projectsData: Project[] = [
     title: "Adeeb AI Interview Agent",
     description:
       "An AI-powered interview platform that conducts voice-based mock interviews, generates context-aware questions, analyzes candidate responses, and provides real-time feedback with detailed performance insights.",
-    tags: ["AI", "OpenAI", "Voice", "Interview", "React"],
+    tags: ["AI", "OpenAI", "TTS", "Self processed answers", "Python", "Follow up questions"],
     demoUrl: "",
     githubUrl: "https://github.com/AdeebTechLab/Adeeb-AI-Voice-interview-Agent-Desktop",
     category: "automation",
     imagePlaceholderColor: "from-slate-900 to-indigo-950",
   },
   {
-  id: "quran-lms",
-  title: "Quran LMS — Learning Management System",
-  description:
-    "A full-featured Quran Learning Management System with separate Admin, Teacher, and Student panels for managing classes, tracking student progress, and streamlining online Quran education.",
-  tags: ["LMS", "Full-Stack", "Admin Panel", "Web App"],
-  demoUrl: "https://lms-delta-ochre.vercel.app/",
-  githubUrl: "https://github.com/Kashan1272/lms",
-  category: "backend",
-  imagePlaceholderColor: "from-indigo-950/80 to-zinc-900",
-},
- {
-  id: "gmail-automation-dashboard",
-  title: "Gmail Automation Dashboard",
-  description:
-    "An end-to-end Gmail automation dashboard built with Python and Streamlit, featuring OAuth 2.0 authentication, scheduled email sending, real-time activity monitoring, and CSV export reporting.",
-  tags: ["Python", "Streamlit", "Gmail API", "OAuth 2.0"],
-  demoUrl: "https://www.linkedin.com/feed/update/urn:li:activity:7459487874368053249/",
-  githubUrl: "https://github.com/Kashan1272/GmailAutomation",
-  category: "automation",
-  imagePlaceholderColor: "from-cyan-950/80 to-zinc-900",
-},
+    id: "gmail-automation-dashboard",
+    title: "Gmail Automation Dashboard",
+    description:
+      "An end-to-end Gmail automation dashboard built with Python and Streamlit, featuring OAuth 2.0 authentication, scheduled email sending, real-time activity monitoring, and CSV export reporting.",
+    tags: ["Python", "Streamlit", "Gmail API", "OAuth 2.0"],
+    demoUrl: "https://www.linkedin.com/feed/update/urn:li:activity:7459487874368053249/",
+    githubUrl: "https://github.com/Kashan1272/GmailAutomation",
+    category: "automation",
+    imagePlaceholderColor: "from-cyan-950/80 to-zinc-900",
+  },
   {
     id: "rag-assistant",
     title: "RAG-Based Knowledge Assistant",
@@ -243,16 +268,16 @@ export const projectsData: Project[] = [
     imagePlaceholderColor: "from-emerald-900/60 to-zinc-900",
   },
   {
-  id: "language-translation-tool",
-  title: "AI Language Translation Tool",
-  description:
-    "A fully functional real-time language translation tool built with Python and Streamlit, supporting 100+ languages with auto-detection and text-to-speech output.",
-  tags: ["Python", "Streamlit", "NLP", "Text-to-Speech"],
-  demoUrl: "https://www.linkedin.com/feed/update/urn:li:activity:7456315307595358209/",
-  githubUrl: "https://github.com/Kashan1272/CodeAlpha_Language-Translation-Tool",
-  category: "ml",
-  imagePlaceholderColor: "from-zinc-900 to-emerald-950/70",
-},
+    id: "language-translation-tool",
+    title: "AI Language Translation Tool",
+    description:
+      "A fully functional real-time language translation tool built with Python and Streamlit, supporting 100+ languages with auto-detection and text-to-speech output.",
+    tags: ["Python", "Streamlit", "NLP", "Text-to-Speech"],
+    demoUrl: "https://www.linkedin.com/feed/update/urn:li:activity:7456315307595358209/",
+    githubUrl: "https://github.com/Kashan1272/CodeAlpha_Language-Translation-Tool",
+    category: "ml",
+    imagePlaceholderColor: "from-zinc-900 to-emerald-950/70",
+  },
 ];
 
 export const certificationsData: CertificationItem[] = [
