@@ -24,7 +24,7 @@ export const personalData = {
   phone: "+92 314 9610174",
   whatsappNumber: "923149610174",
   status: "Open to Opportunities",
-  resumeUrl: "https://drive.google.com/file/d/1PhbJ9Ydgjgh3HLnmaLB3VJDbxtrbwHMA/view?usp=drivesdk",
+  resumeUrl: "https://drive.google.com/file/d/1EpKWCAXwN47USs0TZxilZb1ZlqmfjgJx/view?usp=sharing",
   nationality: "Pakistani",
 
   socials: {
@@ -39,7 +39,6 @@ export const personalData = {
   },
 };
 
-// NOTE: Programming section removed per user request
 export const skillGroups: SkillGroup[] = [
   {
     category: "Backend Development",
@@ -97,7 +96,6 @@ export const skillGroups: SkillGroup[] = [
   },
 ];
 
-// NOTE: Consolidated Intermediate & Pre-Medical into Pre-Engineering per user request
 export const educationData: EducationItem[] = [
   {
     degree: "Matriculation",
@@ -112,7 +110,7 @@ export const educationData: EducationItem[] = [
     institution: "Punjab Group of Colleges, Muzaffargarh",
     period: "2021 - 2023",
     details:
-      "Higher secondary education with core focus on Chemistery, physics, and problem solving.",
+      "Higher secondary education with core focus on chemistry, physics, and problem solving.",
     icon: "Building2",
   },
 
@@ -124,7 +122,6 @@ export const educationData: EducationItem[] = [
       "Focusing on Deep Learning, Computer Vision, Pattern Recognition, and Machine Learning Systems.",
     icon: "GraduationCap",
   },
-
 ];
 
 export const experienceData: ExperienceItem[] = [
@@ -160,31 +157,30 @@ export const experienceData: ExperienceItem[] = [
     company: "10 Pearls",
     period: "August 2026 - September 2026",
     points: [
-      "Built an end-to-end Machine Learning & MLOps projects",
-      "Gained Hands on experience with Data Science, model training, EDA, feature production, Live model deployment",
+      "Built end-to-end Machine Learning and MLOps projects.",
+      "Gained hands-on experience with data science, model training, EDA, feature pipelines, and live model deployment.",
     ],
   },
-
 ];
 
 export const projectsData: Project[] = [
   {
-    id: "AQI prediction",
-    title: "Pearls AQI predictor",
+    id: "aqi-predictor",
+    title: "Pearls AQI Predictor",
     description:
-      "A fully functional real-time AQI prediction project which tell you the AQI of 72 hours while it training every hour and everyday to gather accurate data, built with Python and Streamlit, with model deployment on hopswork.",
-    tags: ["Python", "API integration", "EDA", "Model deployment", "Hopswork"],
+      "A real-time air quality predictor that forecasts AQI for the next 72 hours. Data is collected hourly and the model is retrained daily to stay accurate. Built with Python and Streamlit, with the feature store and model registry on Hopsworks.",
+    tags: ["Python", "API Integration", "EDA", "Model Deployment", "Hopsworks"],
     demoUrl: "https://aqiprediction-ai.streamlit.app/",
     githubUrl: "https://github.com/Kashan1272/Aqi_prediction.git",
     category: "ml",
     imagePlaceholderColor: "from-zinc-900 to-emerald-950/70",
   },
   {
-    id: "Adeeb Lead Hunter",
+    id: "lead-hunter",
     title: "Adeeb AI Lead Hunter",
     description:
-      "A real-time lead hunter project made with free APIs which gather laeds of selected cities and give audit, cold calling script and a proper space to track the lead progress.",
-    tags: ["React", "API integration", "Scrapping"],
+      "A real-time lead generation tool built on free APIs that gathers leads for selected cities, produces an audit and a cold-calling script for each, and provides a workspace to track lead progress.",
+    tags: ["React", "API Integration", "Web Scraping"],
     demoUrl: "https://adeeb-lead-hunter-web-app-six.vercel.app/",
     githubUrl: "https://github.com/AdeebTechLab/Adeeb-Lead-Hunter-WebApp.git",
     category: "backend",
@@ -217,7 +213,7 @@ export const projectsData: Project[] = [
     title: "Adeeb AI Interview Agent",
     description:
       "An AI-powered interview platform that conducts voice-based mock interviews, generates context-aware questions, analyzes candidate responses, and provides real-time feedback with detailed performance insights.",
-    tags: ["AI", "OpenAI", "TTS", "Self processed answers", "Python", "Follow up questions"],
+    tags: ["AI", "OpenAI", "TTS", "Answer Analysis", "Python", "Follow-up Questions"],
     demoUrl: "",
     githubUrl: "https://github.com/AdeebTechLab/Adeeb-AI-Voice-interview-Agent-Desktop",
     category: "automation",

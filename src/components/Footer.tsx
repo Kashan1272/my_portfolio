@@ -174,7 +174,7 @@ export const Footer: React.FC = () => {
               &copy; {new Date().getFullYear()} {personalData.name}. Built with
             </span>
             <Heart className="w-3.5 h-3.5 text-teal-500 fill-teal-500/30 animate-pulse" />
-            <span>AI Precision.</span>
+            <span>using React &amp; Tailwind CSS.</span>
           </div>
 
           <a

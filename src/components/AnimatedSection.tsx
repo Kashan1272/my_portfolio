@@ -9,7 +9,7 @@ interface AnimatedSectionProps {
   duration?: number;
   className?: string;
   animation?: AnimationType;
-  amount?: number; // kitna % section screen mein aana chahiye trigger ke liye
+  amount?: number; // fraction of the section that must be in view to trigger
 }
 
 const animationVariants: Record<AnimationType, Variants> = {
