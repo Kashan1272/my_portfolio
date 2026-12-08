@@ -73,7 +73,7 @@ export const FloatingControls: React.FC = () => {
           },
         }}
         whileTap={{ scale: 0.95 }}
-        className="fixed bottom-6 left-6 z-40 p-3.5 rounded-full bg-emerald-500 text-black shadow-xl shadow-emerald-500/20 group"
+        className="fixed bottom-6 left-6 z-40 p-3.5 rounded-full bg-[#25D366] text-black shadow-xl shadow-[#25D366]/20 group"
         aria-label="Chat on WhatsApp"
       >
         <FaWhatsapp className="w-6 h-6" />

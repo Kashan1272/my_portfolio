@@ -4,7 +4,8 @@ import {
   Layers, Plug, Code2, Network, Bug,
   GitFork, Activity, CheckCircle2, Cpu, Boxes, Flame, LineChart,
   Binary, Table, AreaChart, Camera, Crosshair, Image, MessageSquareText,
-  Wand2, BookOpen, Wrench, Mail, MessageCircle, Laptop
+  Wand2, BookOpen, Wrench, Mail, MessageCircle, Laptop,
+  Globe, LayoutDashboard, Rocket
 } from 'lucide-react';
 import { skillGroups } from '../data/portfolioData';
 import { AnimatedSection } from './AnimatedSection';
@@ -42,6 +43,9 @@ const getIcon = (iconName: string, className: string = 'w-4 h-4') => {
     case 'Wrench': return <Wrench {...props} />;
     case 'Mail': return <Mail {...props} />;
     case 'MessageCircle': return <MessageCircle {...props} />;
+    case 'Globe': return <Globe {...props} />;
+    case 'LayoutDashboard': return <LayoutDashboard {...props} />;
+    case 'Rocket': return <Rocket {...props} />;
     default: return <Cpu {...props} />;
   }
 };
@@ -53,12 +57,13 @@ export const Skills: React.FC = () => {
         
         {/* Section Header */}
         <AnimatedSection animation="fade-up">
-          <div className="flex flex-col items-center text-center space-y-2 mb-16">
+          <div className="section-head flex flex-col items-center text-center space-y-2 mb-16">
             <span className="text-xs font-mono text-teal-500 uppercase tracking-widest">// TECH STACK</span>
             <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-slate-900 dark:text-white flex items-center gap-3">
               <Laptop className="w-7 h-7 text-teal-500" />
               <span>Skills & <span className="text-teal-500">Abilities</span></span>
             </h2>
+            <div className="section-rule" aria-hidden="true" />
             <p className="text-slate-600 dark:text-zinc-500 text-sm max-w-xl">
               Core Technical domains spanning Machine Learning, Computer Vision, Backend Systems & Automation.
             </p>
@@ -91,7 +96,7 @@ export const Skills: React.FC = () => {
                     {group.skills.map((skill) => (
                       <div
                         key={skill.name}
-                        className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-100 dark:bg-zinc-900/90 border border-slate-300 dark:border-zinc-800 text-xs font-mono text-slate-700 dark:text-zinc-300 hover:text-teal-500 transition-all"
+                        className="inline-flex items-center gap-2 px-3 py-1.5 rounded-md bg-slate-100 dark:bg-zinc-900/90 border border-slate-300 dark:border-zinc-800 text-xs font-mono text-slate-700 dark:text-zinc-300 hover:text-teal-500 hover:border-teal-500/50 transition-all"
                       >
                         <span className="text-teal-500">{getIcon(skill.icon, 'w-3.5 h-3.5')}</span>
                         <span>{skill.name}</span>

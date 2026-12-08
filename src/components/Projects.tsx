@@ -28,7 +28,10 @@ export const Projects: React.FC = () => {
     { id: "backend", label: "Backend Development", icon: Server },
     { id: "cv", label: "Computer Vision", icon: Eye },
     { id: "ml", label: "Machine Learning", icon: Brain },
-  ];
+  ].filter(
+    // hide filters that have no projects behind them
+    (cat) => cat.id === "all" || projectsData.some((p) => p.category === cat.id),
+  );
 
   const filteredProjects =
     selectedCategory === "all"
@@ -77,7 +80,7 @@ export const Projects: React.FC = () => {
       <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
         {/* Header */}
         <AnimatedSection animation="fade-up">
-          <div className="flex flex-col items-center text-center space-y-2 mb-12">
+          <div className="section-head flex flex-col items-center text-center space-y-2 mb-12">
             <span className="text-xs font-mono text-teal-500 uppercase tracking-widest">
               // PORTFOLIO WORK
             </span>
@@ -87,6 +90,7 @@ export const Projects: React.FC = () => {
                 Featured <span className="text-teal-500">Projects Slider</span>
               </span>
             </h2>
+            <div className="section-rule" aria-hidden="true" />
             <p className="text-slate-600 dark:text-zinc-500 text-sm max-w-xl">
               Slide through real-world AI chatbots, healthcare real-time
               portals, computer vision systems, and automation tools.

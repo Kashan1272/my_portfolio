@@ -94,6 +94,17 @@ export const skillGroups: SkillGroup[] = [
       { name: "WhatsApp Automation", icon: "MessageCircle" },
     ],
   },
+  {
+    category: "Full Stack Development",
+    icon: "Globe",
+    skills: [
+      { name: "React", icon: "Code2" },
+      { name: "Web Apps", icon: "Globe" },
+      { name: "Admin Panels", icon: "LayoutDashboard" },
+      { name: "API Integration", icon: "Plug" },
+      { name: "Vercel Deployment", icon: "Rocket" },
+    ],
+  },
 ];
 
 export const educationData: EducationItem[] = [

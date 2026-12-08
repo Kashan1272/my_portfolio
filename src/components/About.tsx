@@ -17,12 +17,13 @@ export const About: React.FC = () => {
 
         {/* Section Header */}
         <AnimatedSection animation="fade-up">
-          <div className="flex flex-col items-center text-center space-y-2 mb-16">
+          <div className="section-head flex flex-col items-center text-center space-y-2 mb-16">
             <span className="text-xs font-mono text-teal-500 uppercase tracking-widest">// ABOUT ME</span>
             <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-slate-900 dark:text-white flex items-center gap-3">
               <User className="w-7 h-7 text-teal-500" />
               <span>About <span className="text-teal-500">Me</span></span>
             </h2>
+            <div className="section-rule" aria-hidden="true" />
             <p className="text-slate-600 dark:text-zinc-500 text-sm max-w-xl">
               Passionate AI Engineer merging machine intelligence with practical backend engineering.
             </p>

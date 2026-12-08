@@ -12,7 +12,7 @@ export const Experience: React.FC = () => {
       <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
         {/* Section Header */}
         <AnimatedSection animation="fade-up">
-          <div className="flex flex-col items-center text-center space-y-2 mb-16">
+          <div className="section-head flex flex-col items-center text-center space-y-2 mb-16">
             <span className="text-xs font-mono text-teal-500 uppercase tracking-widest">
               // WORK HISTORY
             </span>
@@ -22,6 +22,7 @@ export const Experience: React.FC = () => {
                 My <span className="text-teal-500">Experience</span>
               </span>
             </h2>
+            <div className="section-rule" aria-hidden="true" />
             <p className="text-slate-600 dark:text-zinc-500 text-sm max-w-xl">
               Hands-on professional engineering experience in backend systems
               and AI automation workflows.
@@ -30,13 +31,14 @@ export const Experience: React.FC = () => {
         </AnimatedSection>
 
         {/* Experience Cards Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 max-w-5xl mx-auto">
+        <div className="exp-timeline flex flex-col gap-8 max-w-4xl mx-auto">
           {experienceData.map((exp, idx) => (
             <AnimatedSection
               key={idx}
-              animation="zoom-in"
+              animation="fade-left"
               delay={idx * 0.15}
               amount={0.2}
+              className="exp-item"
             >
               <div className="glass-card rounded-2xl p-8 border border-slate-300 dark:border-zinc-800/80 hover:border-teal-500/50 transition-all flex flex-col justify-between group shadow-sm h-full">
                 <div>

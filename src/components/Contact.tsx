@@ -33,12 +33,13 @@ export const Contact: React.FC = () => {
         
         {/* Header */}
         <AnimatedSection animation="fade-up">
-          <div className="flex flex-col items-center text-center space-y-2 mb-16">
+          <div className="section-head flex flex-col items-center text-center space-y-2 mb-16">
             <span className="text-xs font-mono text-teal-500 uppercase tracking-widest">// GET IN TOUCH</span>
             <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-slate-900 dark:text-white flex items-center gap-3">
               <MessageSquare className="w-7 h-7 text-teal-500" />
               <span>Get in <span className="text-teal-500">Touch</span></span>
             </h2>
+            <div className="section-rule" aria-hidden="true" />
             <p className="text-slate-600 dark:text-zinc-500 text-sm max-w-xl">
               Have an exciting AI/ML project or job opportunity? Let's build something intelligent together.
             </p>

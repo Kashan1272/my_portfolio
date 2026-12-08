@@ -49,13 +49,17 @@ export const Navbar: React.FC = () => {
       initial={{ opacity: 0, y: -25 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.5, ease: "easeOut" }}
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled
-          ? "bg-slate-50/90 dark:bg-zinc-950/90 backdrop-blur-md border-b border-slate-200 dark:border-zinc-800/80 py-3.5 shadow-md shadow-slate-200/50 dark:shadow-black/40"
-          : "bg-transparent py-5"
+      className={`fixed top-0 left-0 right-0 z-50 px-3 sm:px-6 transition-all duration-300 ${
+        isScrolled ? "py-3" : "py-5"
       }`}
     >
-      <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 flex items-center justify-between">
+      <div
+        className={`max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 flex items-center justify-between rounded-2xl transition-all duration-300 ${
+          isScrolled
+            ? "glass-panel py-2.5"
+            : "border border-transparent py-1"
+        }`}
+      >
         {/* Logo */}
         <a
           href="#home"
@@ -69,8 +73,8 @@ export const Navbar: React.FC = () => {
         </a>
 
         {/* Desktop Nav */}
-        <nav className="hidden lg:flex items-center gap-6">
-          <ul className="flex items-center gap-5">
+        <nav className="hidden lg:flex items-center gap-4">
+          <ul className="flex items-center gap-0.5">
             {navItems.map((item) => {
               const id = item.href.substring(1);
               const isActive = activeSection === id;
@@ -78,16 +82,13 @@ export const Navbar: React.FC = () => {
                 <li key={item.href}>
                   <a
                     href={item.href}
-                    className={`text-sm tracking-wide font-medium transition-colors relative py-1.5 ${
+                    className={`block text-[13px] xl:text-sm font-medium transition-colors px-2.5 xl:px-3 py-1.5 rounded-lg ${
                       isActive
-                        ? "text-teal-600 dark:text-teal-400 font-semibold"
-                        : "text-slate-600 hover:text-slate-900 dark:text-zinc-400 dark:hover:text-zinc-100"
+                        ? "text-teal-700 dark:text-teal-300 bg-teal-500/10 ring-1 ring-inset ring-teal-500/30"
+                        : "text-slate-600 hover:text-slate-900 hover:bg-slate-200/60 dark:text-zinc-400 dark:hover:text-zinc-100 dark:hover:bg-zinc-800/60"
                     }`}
                   >
                     {item.label}
-                    {isActive && (
-                      <span className="absolute bottom-0 left-0 right-0 h-0.5 bg-gradient-to-r from-teal-500 to-emerald-400 rounded-full" />
-                    )}
                   </a>
                 </li>
               );
@@ -156,7 +157,7 @@ export const Navbar: React.FC = () => {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -15 }}
             transition={{ duration: 0.25, ease: "easeOut" }}
-            className="lg:hidden fixed inset-x-0 top-[65px] bg-slate-50/95 dark:bg-zinc-950/95 backdrop-blur-xl border-b border-slate-200 dark:border-zinc-800 px-6 py-6 shadow-2xl"
+            className="lg:hidden fixed inset-x-3 top-[76px] rounded-2xl border bg-slate-50/95 dark:bg-zinc-950/95 backdrop-blur-xl border-b border-slate-200 dark:border-zinc-800 px-6 py-6 shadow-2xl"
           >
             <ul className="flex flex-col gap-2">
               {navItems.map((item) => {
