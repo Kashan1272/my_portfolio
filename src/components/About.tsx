@@ -73,7 +73,7 @@ export const About: React.FC = () => {
                       <span className="text-xs font-mono text-slate-500 dark:text-zinc-500 shrink-0">
                         {item.label}:
                       </span>
-                      <span className="text-sm font-semibold text-slate-800 dark:text-zinc-200 truncate">
+                      <span className="min-w-0 text-sm font-semibold text-slate-800 dark:text-zinc-200 wrap-anywhere">
                         {item.value}
                       </span>
                     </div>

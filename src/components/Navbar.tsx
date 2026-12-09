@@ -63,17 +63,17 @@ export const Navbar: React.FC = () => {
         {/* Logo */}
         <a
           href="#home"
-          className="group flex items-center gap-2.5 font-sans text-xl font-bold tracking-tight text-slate-900 dark:text-white transition-opacity hover:opacity-90"
+          className="group flex shrink-0 items-center gap-2.5 whitespace-nowrap font-sans text-xl font-bold tracking-tight text-slate-900 dark:text-white transition-opacity hover:opacity-90"
         >
           <span className="w-2.5 h-2.5 rounded-full bg-teal-500 group-hover:scale-125 transition-transform" />
           <span className="tracking-tight">{personalData.shortName}</span>
-          <span className="text-xs font-mono text-slate-500 dark:text-zinc-500 font-normal hidden sm:inline-block">
+          <span className="text-xs font-mono text-slate-500 dark:text-zinc-500 font-normal hidden sm:inline-block lg:hidden xl:inline-block">
             / AI-ML
           </span>
         </a>
 
         {/* Desktop Nav */}
-        <nav className="hidden lg:flex items-center gap-4">
+        <nav className="hidden lg:flex items-center gap-3 xl:gap-4">
           <ul className="flex items-center gap-0.5">
             {navItems.map((item) => {
               const id = item.href.substring(1);
@@ -139,6 +139,7 @@ export const Navbar: React.FC = () => {
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             className="p-2 rounded-lg bg-slate-200 dark:bg-zinc-900 border border-slate-300 dark:border-zinc-800 text-slate-800 dark:text-zinc-300"
             aria-label="Toggle navigation menu"
+            aria-expanded={mobileMenuOpen}
           >
             {mobileMenuOpen ? (
               <X className="w-6 h-6" />
@@ -181,15 +182,15 @@ export const Navbar: React.FC = () => {
               })}
             </ul>
 
-            <div className="mt-6 pt-6 border-t border-slate-200 dark:border-zinc-800 flex items-center justify-between">
-              <span className="text-xs font-mono text-slate-500 dark:text-zinc-500">
+            <div className="mt-6 pt-6 border-t border-slate-200 dark:border-zinc-800 flex flex-wrap items-center justify-between gap-3">
+              <span className="min-w-0 break-all text-xs font-mono text-slate-500 dark:text-zinc-500">
                 {personalData.email}
               </span>
               <a
                 href={whatsappHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-teal-500 text-black font-medium text-xs hover:bg-teal-400 transition-colors"
+                className="shrink-0 inline-flex items-center gap-2 px-4 py-2 rounded-full bg-teal-500 text-black font-medium text-xs hover:bg-teal-400 transition-colors"
               >
                 <MessageCircle className="w-3.5 h-3.5" />
                 WhatsApp
